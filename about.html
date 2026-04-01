@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us - Productdepot</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* For mobile nav icon */
+    .mobile-icon {
+      font-size: 24px;
+    }
+  </style>
+</head>
+<body class="bg-white text-gray-900">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-xl bg-white/70 shadow-md">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <h1 class="text-2xl font-bold tracking-wider text-gray-800">
+      Product<span class="text-indigo-600">Depot</span>
+    </h1>
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-700">
+      <a href="index.php" class="hover:text-indigo-600">Home</a>
+      <a href="about.html" class="text-indigo-600 font-semibold">About</a>
+      <a href="catagory.php" class="hover:text-indigo-600">Products</a>
+      <a href="account.php" class="hover:text-indigo-600">Account</a>
+    </nav>
+
+    <!-- Hamburger Icon (only visible on mobile) -->
+    <button id="mobileMenuBtn" class="md:hidden text-gray-800 focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7 mobile-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Bottom Navbar (fixed at bottom) -->
+<nav class="fixed bottom-0 left-0 w-full bg-white shadow-t md:hidden border-t z-50">
+  <div class="flex justify-around items-center text-gray-600 text-sm font-medium py-2">
+    <a href="index.php" class="flex flex-col items-center hover:text-indigo-600">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7m-9 2v8" />
+      </svg>
+      Home
+    </a>
+    <a href="about.html" class="flex flex-col items-center hover:text-indigo-600">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M12 20c4.418 0 8-3.582 8-8s-3.582-8-8-8-8 3.582-8 8 3.582 8 8 8z" />
+      </svg>
+      About
+    </a>
+    <a href="catagory.php" class="flex flex-col items-center hover:text-indigo-600">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-6h6v6m2 4H7a2 2 0 01-2-2V5a2 2 0 012-2h10a2 2 0 012 2v14a2 2 0 01-2 2z" />
+      </svg>
+      Products
+    </a>
+    <a href="account.php" class="flex flex-col items-center hover:text-indigo-600">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mb-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A4 4 0 018 16h8a4 4 0 012.879 1.804M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+      </svg>
+      Account
+    </a>
+  </div>
+</nav>
+
+<!-- Mobile menu toggle JS (optional, remove if not needed) -->
+<script>
+  const btn = document.getElementById('mobileMenuBtn');
+  btn.addEventListener('click', () => {
+    alert("Hamburger menu clicked — but there's no sidebar yet."); // or implement toggle logic here
+  });
+</script>
+
+
+  <!-- Spacer -->
+  <div class="h-24 md:h-28"></div>
+
+  <!-- About Hero Section -->
+<section class="relative overflow-hidden bg-white text-gray-900 py-5">
+  <div class="container mx-auto px-6 lg:px-16 flex flex-col lg:flex-row items-center justify-between gap-20">
+    
+    <!-- Left Image -->
+    <div class="relative w-full max-w-md lg:max-w-lg">
+      <div class="absolute -top-10 -right-10 w-72 h-72 bg-blue-200 rounded-full opacity-30 blur-3xl animate-pulse mix-blend-multiply"></div>
+      <img src="images/pexels-helenalopes-1015568.jpg"
+           alt="About ProductDepot Electronics"
+           class="w-full rounded-3xl shadow-lg transform hover:scale-105 transition duration-500 ease-in-out" />
+    </div>
+
+    <!-- Right Content -->
+    <div class="max-w-2xl text-center lg:text-left">
+      <h2 class="text-4xl md:text-5xl font-extrabold leading-tight mb-6 tracking-tight">
+        About <span class="text-blue-600">ProductDepot</span><br />
+        <span class="bg-gradient-to-r from-blue-400 to-indigo-500 bg-clip-text text-transparent">
+          Your Electronics Supply Partner
+        </span>
+      </h2>
+      <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+        ProductDepot brings you the latest electronics, gadgets, and accessories at wholesale prices. We connect manufacturers and distributors directly with retailers for a seamless B2B experience.
+      </p>
+      <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+        With real‑time stock visibility, secure transactions, and fast logistics, we empower your business to stay ahead in a competitive market.
+      </p>
+         <a href="catagory.php" class="inline-block bg-gradient-to-r from-blue-500 to-teal-400 hover:brightness-110 px-8 py-4 font-semibold rounded-full shadow-md text-white transition transform duration-300 ease-in-out">
+          Explore Products
+        </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Mission Section -->
+<section class="bg-gray-50 py-20">
+  <div class="max-w-6xl mx-auto px-6 text-center">
+    <h3 class="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
+      Our Mission
+    </h3>
+    <p class="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">
+      To empower retailers and distributors with seamless access to the latest electronics, gadgets, and accessories through a reliable, tech‑driven B2B platform—fueling growth, transparency, and efficiency across the supply chain.
+    </p>
+  </div>
+</section>
+
+
+  <!-- Team Section -->
+  <section class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <h3 class="text-3xl md:text-4xl font-bold text-gray-800 mb-12">
+        Meet Our Team
+      </h3>
+      <div class="grid gap-10 md:grid-cols-3">
+        <div>
+          <img src="team1.jpg" alt="Founder" class="w-32 h-32 mx-auto rounded-full shadow-lg mb-4" />
+          <h4 class="text-xl font-semibold">Naman Gupta</h4>
+          <p class="text-gray-500 text-sm">Founder & CEO</p>
+        </div>
+        <div>
+          <img src="images/RiyaDas-photo.jpg" alt="CTO" class="w-32 h-32 mx-auto rounded-full shadow-lg mb-4" />
+          <h4 class="text-xl font-semibold">Riya Das</h4>
+          <p class="text-gray-500 text-sm">Chief Technology Officer</p>
+        </div>
+        <div>
+          <img src="images/Z8XWUBsAHJWomD3t_Headshot_Sharma_Ankit.avif" alt="Marketing Head" class="w-32 h-32 mx-auto rounded-full shadow-lg mb-4" />
+          <h4 class="text-xl font-semibold">Ankit Sharma</h4>
+          <p class="text-gray-500 text-sm">Head of Marketing</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <!-- Footer Section -->
+<footer class="bg-gray-900 text-gray-300 pt-12 pb-8">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+    
+    <!-- Logo & About -->
+    <div>
+      <h2 class="text-2xl font-bold text-white mb-3" style="font-family: 'Montserrat', sans-serif;">
+        PRODUCT<span class="text-indigo-500">DEPOT</span>
+      </h2>
+      <p class="text-sm leading-relaxed">
+        Your one-stop destination for top quality products at unbeatable prices. Trusted by thousands of customers across India.
+      </p>
+    </div>
+
+    <!-- Useful Links -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-3">Useful Links</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="index.php" class="hover:text-indigo-400 transition">Home</a></li>
+        <li><a href="about.html" class="hover:text-indigo-400 transition">About</a></li>
+        <li><a href="catagory.php" class="hover:text-indigo-400 transition">Category</a></li>
+        <li><a href="account.php" class="hover:text-indigo-400 transition">Account</a></li>
+      </ul>
+    </div>
+
+    <!-- Customer Support -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-3">Support</h3>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#" class="hover:text-indigo-400 transition">Help Center</a></li>
+        <li><a href="#" class="hover:text-indigo-400 transition">Privacy Policy</a></li>
+        <li><a href="#" class="hover:text-indigo-400 transition">Terms & Conditions</a></li>
+        <li><a href="#" class="hover:text-indigo-400 transition">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <!-- Stay Connected -->
+    <div>
+      <h3 class="text-lg font-semibold text-white mb-3">Connect With Us</h3>
+      <p class="text-sm mb-3">Follow us on social media for updates and offers.</p>
+      <div class="flex space-x-4">
+        <a href="#" class="hover:text-indigo-500 transition">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M22 5.75c-.8.36-1.66.6-2.56.71a4.48 4.48 0 001.98-2.48 8.95 8.95 0 01-2.83 1.08A4.46 4.46 0 0015.5 4a4.5 4.5 0 00-4.5 4.5c0 .36.04.7.11 1.03A12.75 12.75 0 013 5.11a4.5 4.5 0 001.39 6.01 4.48 4.48 0 01-2.04-.56v.06a4.5 4.5 0 003.61 4.42 4.46 4.46 0 01-2.03.08 4.5 4.5 0 004.2 3.12 9 9 0 01-5.56 1.91A9.05 9.05 0 012 19.45a12.73 12.73 0 006.88 2.02c8.27 0 12.79-6.85 12.79-12.79l-.01-.58A9.2 9.2 0 0024 4.56a9 9 0 01-2.61.71A4.52 4.52 0 0022 5.75z"/>
+          </svg>
+        </a>
+        <a href="#" class="hover:text-indigo-500 transition">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12a9.99 9.99 0 0015.19 8.46l4.38 1.54-1.54-4.38A9.97 9.97 0 0022 12z"/>
+          </svg>
+        </a>
+        <a href="#" class="hover:text-indigo-500 transition">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M19.75 2H4.25A2.25 2.25 0 002 4.25v15.5A2.25 2.25 0 004.25 22h15.5A2.25 2.25 0 0022 19.75V4.25A2.25 2.25 0 0019.75 2zM8 18.25H5.75v-8.5H8v8.5zm-1.13-9.75a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zM18.25 18.25h-2.25v-4.25c0-1.01-.82-1.83-1.83-1.83s-1.83.82-1.83 1.83v4.25H10.5v-8.5h2.25v1.25c.63-.88 1.67-1.45 2.75-1.45 2.21 0 4 1.79 4 4v4.7z"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="mt-8 border-t border-gray-700 pt-4 text-center text-sm text-gray-500">
+    &copy; 2025 PRODUCTDEPOT. All rights reserved.
+  </div>
+</footer>
+
+</body>
+</html>

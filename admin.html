@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+
+  <!-- Mobile Header -->
+  <header class="md:hidden bg-gray-900 text-white p-4 flex items-center justify-between">
+    <h2 class="text-xl font-bold">Admin Panel</h2>
+    <button id="mobileMenuToggle" class="focus:outline-none">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2"
+           viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 6h16M4 12h16M4 18h16"></path>
+      </svg>
+    </button>
+  </header>
+
+  <div class="flex h-screen">
+
+    <!-- Sidebar -->
+    <aside id="sidebarMenu" class="hidden md:flex flex-col w-64 bg-gray-900 text-white p-6 md:relative absolute z-50">
+      <h2 class="text-2xl font-bold mb-8">Admin Panel</h2>
+      <nav class="space-y-3">
+        <a href="#" class="block px-4 py-2 rounded hover:bg-gray-700">Dashboard</a>
+        <a href="user-management.php" class="block px-4 py-2 rounded hover:bg-gray-700">Users</a>
+        <a href="product-management.php" class="block px-4 py-2 rounded hover:bg-gray-700">View Products</a>
+        <a href="add-product.php" class="block px-4 py-2 rounded hover:bg-gray-700">Add Products</a>
+        <a href="quote-requests.php" class="block px-4 py-2 rounded hover:bg-gray-700">Quatations Request</a>
+         <a href="create-requests.php" class="block px-4 py-2 rounded hover:bg-gray-700">Quatations Request</a>
+        
+        <a href="generate-bill.php" class="block px-4 py-2 rounded hover:bg-gray-700">Create Invoice</a>
+        <a href="all-invoices.php" class="block px-4 py-2 rounded hover:bg-gray-700">View Invoice</a>
+      </nav>
+    </aside>
+
+    <!-- Main Section -->
+    <div class="flex-1 flex flex-col">
+
+      <!-- Desktop Header -->
+      <header class="hidden md:flex bg-white shadow p-4 items-center justify-between">
+        <h1 class="text-xl font-semibold">Dashboard</h1>
+        <span>Welcome, Admin</span>
+      </header>
+
+      <!-- Main Content -->
+      <main class="p-4 overflow-y-auto">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+          <div class="bg-white p-6 rounded-2xl shadow">📊 Card 1</div>
+          <div class="bg-white p-6 rounded-2xl shadow">👤 Card 2</div>
+          <div class="bg-white p-6 rounded-2xl shadow">📁 Card 3</div>
+        </div>
+      </main>
+
+    </div>
+  </div>
+
+  <!-- Mobile Menu Toggle Script -->
+  <script>
+    const toggleBtn = document.getElementById('mobileMenuToggle');
+    const sidebar = document.getElementById('sidebarMenu');
+
+    toggleBtn.addEventListener('click', () => {
+      sidebar.classList.toggle('hidden');
+    });
+  </script>
+
+</body>
+</html>
